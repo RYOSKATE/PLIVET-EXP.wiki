@@ -22,7 +22,7 @@ PLIVETの画面は大きく分けて5つの部品で構成されています。
   * 補完機能
     * `re`まで書けば`return`など候補を提示、選択することで楽に入力できる機能です。
   * もし画面に表示が収まっていない場合は、ブラウザの全画面表示や縮小表示を推奨します。
-  * ![Edge](https://github.com/RYOSKATE/PLIVET-EXP/wiki/images/PLIVET-btn-ctrl.png)
+  * ![Edge](https://github.com/RYOSKATE/PLIVET-EXP/wiki/images/edge.png)
     * 実験環境のブラウザ(Edge)の場合は、右上の･･･ボタンを押し、[拡大]メニューから変更できます。
 * キャンバス
   * 画面右側の可視化表示用の部品です、
